@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Hador — Build faster. Learn smarter.</title>
+<desc id="desc">Dark green developer showcase banner with an abstract code editor.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10271d"/><stop offset="1" stop-color="#193b2b"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#a6d9bb" stroke-opacity=".065"/></pattern></defs>
+<rect width="1200" height="420" rx="24" fill="url(#bg)"/><rect width="1200" height="420" rx="24" fill="url(#grid)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="64" y="58" width="49" height="49" rx="11" fill="#a6d9bb"/>
+<path d="M76 71v23m25-23v23M76 82h25" stroke="#11271c" stroke-width="6" stroke-linecap="round"/>
+<text x="128" y="94" fill="#f3fbf5" font-size="35" font-weight="700" letter-spacing="3">HADOR</text>
+<text x="64" y="163" fill="#a6d9bb" font-size="17" font-weight="700" letter-spacing="2">SOFTWARE PROJECTS &amp; DEVELOPER TEMPLATES</text>
+<text x="64" y="227" fill="#ffffff" font-size="52" font-weight="700">Build faster.</text>
+<text x="64" y="287" fill="#ffffff" font-size="52" font-weight="700">Learn smarter.</text>
+<text x="64" y="343" fill="#c6e2d0" font-size="21">Flutter • Dart • Android • Documentation</text>
+<rect x="785" y="72" width="350" height="275" rx="18" fill="#102119" stroke="#5d9877" stroke-width="2"/>
+<path d="M785 116h350" stroke="#345844"/>
+<circle cx="810" cy="94" r="5" fill="#a6d9bb"/><circle cx="827" cy="94" r="5" fill="#57966d"/><circle cx="844" cy="94" r="5" fill="#345844"/>
+<text x="814" y="157" fill="#a6d9bb" font-size="17" font-family="monospace">DEVELOPER SHOWCASE</text>
+<path d="m900 195-30 30 30 30m120-60 30 30-30 30m-45-72-30 84" stroke="#a6d9bb" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="815" y="298" width="135" height="8" rx="4" fill="#57966d"/><rect x="962" y="298" width="79" height="8" rx="4" fill="#345844"/>
+</g></svg>
