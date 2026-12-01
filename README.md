@@ -23,11 +23,14 @@ A customizable Android personal finance app project for learning Flutter develop
 - Income and expense tracking with a financial dashboard
 - Transaction filtering, search and budget management
 - Financial statistics and spending charts
+- Recurring income and expenses, budget notifications and currency selection
 - Local SQLite storage
 - English, French and Arabic localization
 - Light and dark themes
 
 [Explore ExpenseBuddy features and technical requirements](products/expensebuddy/README.md) · [Check product availability on Hador](https://payhip.com/hador)
+
+[ExpenseBuddy screenshot gallery](products/expensebuddy/screenshots/README.md) (in preparation)
 
 ## Built for developers and learners
 
