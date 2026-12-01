@@ -10,11 +10,18 @@ ExpenseBuddy is a customizable Android personal finance application project buil
 | --- | --- |
 | Dashboard | Balance, income and expense summaries |
 | Transactions | Categorization, filtering and search |
-| Budgets | Budget management |
+| Budgets | Monthly category budgets and configurable budget alerts |
+| Recurring transactions | Configure automatic income and expenses |
+| Currency | Select the display currency in settings |
+| Data management | Reset transactions or balance and recalculate the balance |
 | Statistics | Spending by category and monthly trends |
 | Storage | Local SQLite persistence for offline use |
 | Localization | English, French and Arabic |
 | Appearance | Light and dark themes |
+
+## Screenshots
+
+[Open the screenshot gallery](screenshots/README.md) (in preparation).
 
 ## Technology stack
 
