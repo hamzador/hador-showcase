@@ -12,6 +12,8 @@ Fonctionnalités principales : suivi des revenus et dépenses, budgets, statisti
 
 [Découvrir la fiche technique](products/expensebuddy/README.md) · [Consulter la disponibilité sur Hador](https://payhip.com/hador)
 
+[Galerie de captures d’écran](products/expensebuddy/screenshots/README.md) (en préparation).
+
 Ce dépôt public est une vitrine : il ne contient ni le code source de l'application ni les fichiers distribués séparément. Les conditions de licence applicables sont celles du produit concerné. Les étudiants doivent respecter les règles d'intégrité académique de leur établissement.
 
 **Build faster. Learn smarter.**
