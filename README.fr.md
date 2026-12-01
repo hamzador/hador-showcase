@@ -12,7 +12,12 @@ Fonctionnalités principales : suivi des revenus et dépenses, budgets, statisti
 
 [Découvrir la fiche technique](products/expensebuddy/README.md) · [Consulter la disponibilité sur Hador](https://payhip.com/hador)
 
-[Galerie de captures d’écran](products/expensebuddy/screenshots/README.md) (en préparation).
+<p align="center">
+  <a href="products/expensebuddy/screenshots/01-dashboard-dark.jpg"><img src="products/expensebuddy/screenshots/01-dashboard-dark.jpg" alt="Tableau de bord en mode sombre" width="220" /></a>
+  <a href="products/expensebuddy/screenshots/07-dashboard-light.jpg"><img src="products/expensebuddy/screenshots/07-dashboard-light.jpg" alt="Tableau de bord en mode clair" width="220" /></a>
+</p>
+
+[Voir les 7 captures originales de l’application](products/expensebuddy/screenshots/README.md).
 
 Ce dépôt public est une vitrine : il ne contient ni le code source de l'application ni les fichiers distribués séparément. Les conditions de licence applicables sont celles du produit concerné. Les étudiants doivent respecter les règles d'intégrité académique de leur établissement.
 
