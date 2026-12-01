@@ -21,7 +21,15 @@ ExpenseBuddy is a customizable Android personal finance application project buil
 
 ## Screenshots
 
-[Open the screenshot gallery](screenshots/README.md) (in preparation).
+Original Android screenshots in French, showing the actual interface.
+
+<p align="center">
+  <a href="screenshots/01-dashboard-dark.jpg"><img src="screenshots/01-dashboard-dark.jpg" alt="ExpenseBuddy dashboard in dark mode" width="220" /></a>
+  <a href="screenshots/02-transactions.jpg"><img src="screenshots/02-transactions.jpg" alt="ExpenseBuddy transactions and filters" width="220" /></a>
+  <a href="screenshots/03-statistics.jpg"><img src="screenshots/03-statistics.jpg" alt="ExpenseBuddy spending statistics" width="220" /></a>
+</p>
+
+[View the full gallery: all 7 screenshots](screenshots/README.md).
 
 ## Technology stack
 
