@@ -30,7 +30,15 @@ A customizable Android personal finance app project for learning Flutter develop
 
 [Explore ExpenseBuddy features and technical requirements](products/expensebuddy/README.md) · [Check product availability on Hador](https://payhip.com/hador)
 
-[ExpenseBuddy screenshot gallery](products/expensebuddy/screenshots/README.md) (in preparation)
+#### App preview
+
+<p align="center">
+  <a href="products/expensebuddy/screenshots/01-dashboard-dark.jpg"><img src="products/expensebuddy/screenshots/01-dashboard-dark.jpg" alt="ExpenseBuddy dashboard in dark mode" width="220" /></a>
+  <a href="products/expensebuddy/screenshots/02-transactions.jpg"><img src="products/expensebuddy/screenshots/02-transactions.jpg" alt="ExpenseBuddy transactions and filters" width="220" /></a>
+  <a href="products/expensebuddy/screenshots/03-statistics.jpg"><img src="products/expensebuddy/screenshots/03-statistics.jpg" alt="ExpenseBuddy spending statistics" width="220" /></a>
+</p>
+
+[View all 7 original Android screenshots](products/expensebuddy/screenshots/README.md)
 
 ## Built for developers and learners
 
